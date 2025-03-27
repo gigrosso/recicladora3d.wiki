@@ -1,7 +1,7 @@
 Welcome to the recicladora3d wiki!
 
 
-# [Impressões de Parâmetro](Impressões de Parâmetro)
+# Impressões de Parâmetro
 - [ABS](ABS)
   - [Bowden](Bowden-ABS)  
     - [EB1AV41050324](EB1AV41050324)
