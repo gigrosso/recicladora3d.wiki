@@ -1,2 +1,2 @@
-* Direct Drive
-* Bowden
+  - ### [Bowden](Bowden-PLA)
+  - ### [Direct Drive](Direct-Drive-PLA)
