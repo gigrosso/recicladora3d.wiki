@@ -12,73 +12,73 @@
     - [EB2AV41051424](EB2AV41051424)
     - [EB2AV44051424](EB2AV44051424)
 
-    <!-->*All in One*-->
+    <!-- >*All in One*-->
 
     >*Twisted Vase*
     - [EB4AV41003101](EB4AV41003101)
 
-    <!-->*Bomba Peristaltica*-->
+    <!-- >*Bomba Peristaltica*-->
 
     >*Shark Clip*
     - [EB6AV41050324](EB6AV41050324)
     - [EB6AV44050324](EB6AV44050324)
 
-    <!-->*Puzze Cube*-->
-
-    <!-->*Tecido 3D*-->
+    >*Puzze Cube*
+    - [EB7AV41056324](EB7AV41056324)
+    <!-- >*Tecido 3D*-->
 
     >*Rolamento*
     - [EB9AV42101323](EB9AV42101323)
 
 
   - [Direct Drive](Direct-Drive-ABS)
-    <!-->*CubeXYZ*-->
+    <!-- >*CubeXYZ*-->
 
-    <!-->*Cute Octupos*-->
+    <!-- >*Cute Octupos*-->
 
-    <!-->*All in One*-->
+    <!-- >*All in One*-->
 
-    <!-->*Bomba Peristaltica*-->
+    <!-- >*Bomba Peristaltica*-->
 
-    <!-->*Shark Clip*-->
+    <!-- >*Shark Clip*-->
 
-    <!-->*Puzze Cube*-->
+    <!-- >*Puzze Cube*-->
 
-    <!-->*Tecido 3D*-->
+    <!-- >*Tecido 3D*-->
 
-    <!-->*Rolamento*-->
+    <!-- >*Rolamento*-->
 
 - [PLA](PLA)
   - [Bowden](Bowden-PLA)
-    <!-->*CubeXYZ*-->
+    <!-- >*CubeXYZ*-->
 
-    <!-->*Cute Octupos*-->
+    <!-- >*Cute Octupos*-->
 
-    <!-->*All in One*-->
+    <!-- >*All in One*-->
 
-    <!-->*Bomba Peristaltica*-->
+    <!-- >*Bomba Peristaltica*-->
 
-    <!-->*Shark Clip*-->
+    <!-- >*Shark Clip*-->
 
-    <!-->*Puzze Cube*-->
+    <!-- >*Puzze Cube*-->
 
-    <!-->*Tecido 3D*-->
+    <!-- >*Tecido 3D*-->
 
-    <!-->*Rolamento*-->
+    <!-- >*Rolamento*-->
 
   - [Direct Drive](Direct-Drive-PLA)
-    <!-->*CubeXYZ*-->
+    <!-- >*CubeXYZ*-->
 
-    <!-->*Cute Octupos*-->
+    <!-- >*Cute Octupos*-->
 
-    <!-->*All in One*-->
+    <!-- >*All in One*-->
 
-    <!-->*Bomba Peristaltica*-->
+    <!-- >*Bomba Peristaltica*-->
 
-    <!-->*Shark Clip*-->
+    <!-- >*Shark Clip*-->
 
-    <!-->*Puzze Cube*-->
+    <!-- >*Puzze Cube*-->
 
-    <!-->*Tecido 3D*-->
+    <!-- >*Tecido 3D*-->
 
-    <!-->*Rolamento*-->
+    <!-- >*Rolamento*-->
