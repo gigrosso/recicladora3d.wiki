@@ -1,84 +1,85 @@
 # Impressões de Parâmetro
 - [ABS](ABS)
   - [Bowden](Bowden-ABS) 
-    >*CubeXYZ*
+    <br>|*CubeXYZ*
     - [EB1AV41050324](EB1AV41050324)
     - [EB1AV42050324](EB1AV42050324)
     - [EB1AV43050324](EB1AV43050324)
     - [EB1AV44050324](EB1AV44050324)
 
-    >*Cut Octupos*
+    <br>|*Cut Octupos*
     <!-- [EB2AV41050424](EB2AV41050424)-->
     - [EB2AV41051424](EB2AV41051424)
     - [EB2AV44051424](EB2AV44051424)
 
-    <!-- >*All in One*-->
+    <!-- <br>|*All in One*-->
 
-    >*Twisted Vase*
+    <br>|*Twisted Vase*
     - [EB4AV41003101](EB4AV41003101)
 
-    <!-- >*Bomba Peristaltica*-->
+    <br>|*Bomba Peristaltica*
+    - [EB5AV41057324](EB5AV41057324)
 
-    >*Shark Clip*
+    <br>|*Shark Clip*
     - [EB6AV41050324](EB6AV41050324)
     - [EB6AV44050324](EB6AV44050324)
 
-    >*Puzze Cube*
+    <br>|*Puzze Cube*
     - [EB7AV41056324](EB7AV41056324)
     <!-- >*Tecido 3D*-->
 
-    >*Rolamento*
+    <br>|*Rolamento*
     - [EB9AV42101323](EB9AV42101323)
 
 
   - [Direct Drive](Direct-Drive-ABS)
-    <!-- >*CubeXYZ*-->
+    <!-- <br>|*CubeXYZ*-->
 
-    <!-- >*Cute Octupos*-->
+    <!-- <br>|*Cute Octupos*-->
 
-    <!-- >*All in One*-->
+    <!-- <br>|*All in One*-->
 
-    <!-- >*Bomba Peristaltica*-->
+    <!-- <br>|*Bomba Peristaltica*-->
 
-    <!-- >*Shark Clip*-->
+    <!-- <br>|*Shark Clip*-->
 
-    <!-- >*Puzze Cube*-->
+    <!-- <br>|*Puzze Cube*-->
 
-    <!-- >*Tecido 3D*-->
+    <!-- <br>|*Tecido 3D*-->
 
-    <!-- >*Rolamento*-->
+    <!-- <br>|*Rolamento*-->
 
 - [PLA](PLA)
   - [Bowden](Bowden-PLA)
-    <!-- >*CubeXYZ*-->
+    <!-- <br>|*CubeXYZ*-->
 
-    <!-- >*Cute Octupos*-->
+    <!-- <br>|*Cute Octupos*-->
 
-    <!-- >*All in One*-->
+    <!-- <br>|*All in One*-->
 
-    <!-- >*Bomba Peristaltica*-->
+    <!-- <br>|*Bomba Peristaltica*-->
 
-    <!-- >*Shark Clip*-->
+    <!-- <br>|*Shark Clip*-->
 
-    <!-- >*Puzze Cube*-->
+    <!-- <br>|*Puzze Cube*-->
 
-    <!-- >*Tecido 3D*-->
+    <!-- <br>|*Tecido 3D*-->
 
-    <!-- >*Rolamento*-->
+    <!-- <br>|*Rolamento*-->
 
   - [Direct Drive](Direct-Drive-PLA)
-    <!-- >*CubeXYZ*-->
+    <!-- <br>|*CubeXYZ*-->
 
-    <!-- >*Cute Octupos*-->
+    <!-- <br>|*Cute Octupos*-->
 
-    <!-- >*All in One*-->
+    <!-- <br>|*All in One*-->
 
-    <!-- >*Bomba Peristaltica*-->
+    <!-- <br>|*Bomba Peristaltica*-->
 
-    <!-- >*Shark Clip*-->
+    <!-- <br>|*Shark Clip*-->
 
-    <!-- >*Puzze Cube*-->
+    <!-- <br>|*Puzze Cube*-->
 
-    <!-- >*Tecido 3D*-->
+    <!-- <br>|*Tecido 3D*-->
 
-    <!-- >*Rolamento*-->
+    <!-- <br>|*Rolamento*-->
