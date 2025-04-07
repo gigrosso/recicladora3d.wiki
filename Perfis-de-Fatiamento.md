@@ -186,6 +186,26 @@
 | **Impressora**                 | Ender 3            |                   |                     |
 
 ---
+#### Parâmetros para PGDI_10
+
+| **Parâmetros Variados**       | **Variações**      | **Raft**          |                     |
+|-------------------------------|--------------------|-------------------|---------------------|
+| **bico**                       | 1.0                | **Margem Adicional** | 5mm               |
+| **Altura de camada inicial**  | 0.4                | **Vão do raft**     | 0.3mm              |
+| **altura da camada**           | 0.8                | **Espessura base raft** | 0.2mm           |
+| **densidade**                  | 5%                 | **Largura linha base raft** | 0.8mm       |
+| **Padrão interno**             | Octeto             | **Sobreposição**    | 0%                 |
+| **Material**                   | PLA                | **Camadas centrais raft** | 2             |
+| **parede**                     | 1                  | **Espessura meio raft** | 0.3mm           |
+| **topo**                       | 3                  | **Espaçamento meio raft** | 1.0mm          |
+| **base**                       | 2                  | **Deslocamento z raft** | 0               |
+| **aderência**                  | raft               | **Camada superior Raft** | 2             |
+| **refrigeração**               | 255                  | **Parede Raft**     | 1                  |
+| **velocidade**                 | Ñ                  | **Resfriamento**    | 0                  |
+| **extrusor**                   | Bowden             |                   |                     |
+| **Impressora**                 | Ender 3            |                   |                     |
+
+---
 
 #### Parâmetros para PGDI_13
 
