@@ -103,6 +103,48 @@
 
 ---
 
+### Parâmetros para PGDI_6
+
+| **Parâmetros Variados**       | **Variações**      | **Skirt**         |                     |
+|-------------------------------|--------------------|-------------------|---------------------|
+| **bico**                       | 1.0                | **Linhas**        | 3                   |
+| **Altura de camada inicial**  | 0.4                | **Altura**        | 1                   |
+| **altura da camada**           | 0.8                | **Distância**     | 10mm                |
+| **densidade**                  | 5%                 | **Mínimo comprimento** | 250mm           |
+| **Padrão interno**             | Octeto             |                   |                     |
+| **Material**                   | PLA                |                   |                     |
+| **parede**                     | 1                  |                   |                     |
+| **topo**                       | 3                  |                   |                     |
+| **base**                       | 2                  |                   |                     |
+| **aderência**                  | skirt              |                   |                     |
+| **refrigeração**               | 255                  |                   |                     |
+| **velocidade**                 | Ñ                  |                   |                     |
+| **extrusor**                   | Bowden             |                   |                     |
+| **Impressora**                 | Ender 3            |                   |                     |
+
+---
+
+#### Parâmetros para PGDI_7
+
+| **Parâmetros Variados**       | **Variações**      | **Brin**          |                     |
+|-------------------------------|--------------------|-------------------|---------------------|
+| **bico**                       | 0.4                | **Comprimento mínimo** | 250mm           |
+| **Altura de camada inicial**  | 0.4                | **Largura linha base raft** | 8mm         |
+| **altura da camada**           | 0.8                | **Linhas**        | 20                  |
+| **densidade**                  | 5%                 | **Distância**     | 0                   |
+| **Padrão interno**             | Octeto             | **Localização**   | Yudo                |
+| **Material**                   | PLA                | **Marge**         | 1.6mm               |
+| **parede**                     | 4                  |                   |                     |
+| **topo**                       | 2                  |                   |                     |
+| **base**                       | 4                  |                   |                     |
+| **aderência**                  | Brin               |                   |                     |
+| **refrigeração**               | 255                  |                   |                     |
+| **velocidade**                 | Ñ                  |                   |                     |
+| **extrusor**                   | Bowden             |                   |                     |
+| **Impressora**                 | Ender 3            |                   |                     |
+
+---
+
 #### Parâmetros para PGDI_8
 
 | **Parâmetros Variados**       | **Variações**      | **Raft**          |                     |
