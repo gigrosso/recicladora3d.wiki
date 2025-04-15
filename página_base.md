@@ -13,7 +13,7 @@
 | Tempo de Impressão | :: |    | :: |
 | Material Gasto     | m    | g  | m/g |
 | Perda              | 0g       | 0% ||
-<!--| Gato energetico |   |||-->
+<!--| Gasto energetico |   |||-->
 
 <!--
 #### Parâmetros:
