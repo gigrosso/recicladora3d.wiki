@@ -128,7 +128,7 @@
 
 | **Parâmetros Variados**       | **Variações**      | **Brin**          |                     |
 |-------------------------------|--------------------|-------------------|---------------------|
-| **bico**                       | 0.4                | **Comprimento mínimo** | 250mm           |
+| **bico**                       | 1.0                | **Comprimento mínimo** | 250mm           |
 | **Altura de camada inicial**  | 0.4                | **Largura linha base raft** | 8mm         |
 | **altura da camada**           | 0.8                | **Linhas**        | 20                  |
 | **densidade**                  | 5%                 | **Distância**     | 0                   |
