@@ -294,3 +294,23 @@
 
 ---
 
+#### Parâmetros para PGDI_17
+
+| **Parâmetros Variados**       | **Variações**      | **Raft**          |                     |
+|-------------------------------|--------------------|-------------------|---------------------|
+| **bico**                       | 1.0                | **Margem Adicional** | 10mm               |
+| **Altura de camada inicial**  | 0.4                | **Vão do raft**     | 0.3mm              |
+| **altura da camada**           | 0.8                | **Espessura base raft** | 0.1mm           |
+| **densidade**                  | 5%                 | **Largura linha base raft** | 1.0mm       |
+| **Padrão interno**             | Octeto             | **Sobreposição**    | 0%                 |
+| **Material**                   | ABS                | **Camadas centrais raft** | 1             |
+| **parede**                     | 1                  | **Espessura meio raft** | 0.3mm           |
+| **topo**                       | 3                  | **Espaçamento meio raft** | 0.5mm          |
+| **base**                       | 2                  | **Deslocamento z raft** | 0               |
+| **aderência**                  | raft               | **Camada superior Raft** | 1             |
+| **refrigeração**               | 0                  | **Parede Raft**     | 1                  |
+| **velocidade**                 | Ñ                  | **Resfriamento**    | 0                  |
+| **extrusor**                   | Bowden             |                   |                     |
+| **Impressora**                 | Ender 3            |                   |                     |
+
+---
