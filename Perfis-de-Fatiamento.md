@@ -207,7 +207,7 @@
 
 ---
 
-#### Parâmetros:
+#### Parâmetros para PGDI_11
 
 | **Perfil** | **PGDI_11** |
 |---|---|
@@ -252,6 +252,27 @@
 | **Angulação Mínima** | 60º              |
 | **Área Mínima de Suporte** | 2mm²        |
 | **Distância do Suporte** | 0.2mm        |
+
+---
+
+#### Parâmetros para PGDI_12
+
+| **Parâmetros Variados**       | **Variações**      | **Brin**          |                     |
+|-------------------------------|--------------------|-------------------|---------------------|
+| **bico**                       | 1.0                | **Comprimento mínimo** | 250mm           |
+| **Altura de camada inicial**  | 0.1                | **Largura linha base raft** | 8mm         |
+| **altura da camada**           | 0.1                | **Linhas**        | 20                  |
+| **densidade**                  | 5%                 | **Distância**     | 0                   |
+| **Padrão interno**             | Octeto             | **Localização**   | Externo             |
+| **Material**                   | ABS                | **Marge**         | 1.6mm               |
+| **parede**                     | 4                  |                   |                     |
+| **topo**                       | 2                  |                   |                     |
+| **base**                       | 4                  |                   |                     |
+| **aderência**                  | raft               |                   |                     |
+| **refrigeração**               | 0                  |                   |                     |
+| **velocidade**                 | Ñ                  |                   |                     |
+| **extrusor**                   | Bowden             |                   |                     |
+| **Impressora**                 | Ender 3            |                   |                     |
 
 ---
 
