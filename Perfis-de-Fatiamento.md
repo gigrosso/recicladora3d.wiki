@@ -362,25 +362,3 @@
 | **Impressora**                 | Ender 3            |                   |                     |
 
 ---
-
-#### Parâmetros para PGDI_18
-
-| **Parâmetros Variados**       | **Variações**      | **Raft**          |                     |
-|-------------------------------|--------------------|-------------------|---------------------|
-| **bico**                       | 1                  | **Margem Adicional** | 10mm               |
-| **Altura de camada inicial**  | 0.2                | **Vão do raft**     | 0.3mm              |
-| **altura da camada**           | 0.8                | **Espessura base raft** | 0.1mm           |
-| **densidade**                  | 0%                 | **Largura linha base raft** | 1.0mm       |
-| **Material**                   | ABS                | **Sobreposição**    | 0%                 |
-| **parede**                     | 1                  | **Camadas centrais raft** | 3             |
-| **topo**                       | 0                  | **Espessura meio raft** | 0.2mm           |
-| **base**                       | 1                  |                   |                     |
-| **aderência**                  | raft               | **Deslocamento z raft** | 0               |
-| **refrigeração**               | 0                  | **Camada superior Raft** | 1             |
-| **velocidade**                 | Ñ                  | **Parede Raft**     | 1                  |
-| **extrusor**                   | Bowden             | **Resfriamento**    | 0                  |
-| **Impressora**                 | Ender 3            |                   |                     |
-| **Vase Mode**                  | Normal             |                   |                     |
-
-
----
