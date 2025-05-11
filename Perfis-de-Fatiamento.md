@@ -262,12 +262,12 @@
 | **bico**                       | 1.0                | **Comprimento mínimo** | 250mm           |
 | **Altura de camada inicial**  | 0.1                | **Largura linha base raft** | 8mm         |
 | **altura da camada**           | 0.1                | **Linhas**        | 20                  |
-| **densidade**                  | 5%                 | **Distância**     | 0                   |
+| **densidade**                  | 10%                 | **Distância**     | 0                   |
 | **Padrão interno**             | Octeto             | **Localização**   | Externo             |
 | **Material**                   | ABS                | **Marge**         | 1.6mm               |
-| **parede**                     | 4                  |                   |                     |
-| **topo**                       | 2                  |                   |                     |
-| **base**                       | 4                  |                   |                     |
+| **parede**                     | 1                  |                   |                     |
+| **topo**                       | 3                  |                   |                     |
+| **base**                       | 2                  |                   |                     |
 | **aderência**                  | raft               |                   |                     |
 | **refrigeração**               | 0                  |                   |                     |
 | **velocidade**                 | Ñ                  |                   |                     |
