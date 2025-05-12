@@ -31,6 +31,7 @@ E|B|1|A|V|4|4|05|0|3|2|4
 |4 - Bico
 -> 4 - 0.4mm
 -> 6 - 0.6mm
+-> 8 - 0.8mm
 -> 0 - 1.0mm
 
 |4 - Resolução (Camadas)
@@ -48,19 +49,36 @@ E|B|1|A|V|4|4|05|0|3|2|4
 |05 - Densidade
 -> 00 - 0%
 -> 05 - 5%
+-> 08 - 8%
 -> 10 - 10%
 -> 15 - 15%
+-> 20 - 20%
 
 |0 - Variação
 -> 0 - nenhuma variação
 -> 1 - Substitui o Skirt por Raft
 -> 2 - Substitui o Skirt por Brim
+-> 3 - Vase mode com Brim
+-> 4 - Vase mode com Raft
+-> 5 - Vase mode com cobertura
+-> 6 - Utilizado suporte e modelo escalonado
+-> 7 - Utilizado suporte
+-> 8 - Modelo escalonado
+-> 9 - alteração de densidade
+-> A - Utilizado Suporte e raft
+-> B - Utilizado suporte e Brim
+-> C - Brim e alteração de densidade
+-> D - Utilizado suporte, Modelo escalonado e Raft
+-> E - Utilizado suporte, modelo escalonado e Brim
+
 
 |3 - Quantidade de camadas na base
 -> 3 - 3 camadas de base
+-> A - Utilizado mais de 9 camadas
 
 |2 - Quantidade de camadas no topo
 -> 2 - 2 Camadas de topo
+-> A - Utilizado mais de 9 camadas
 
 |4 - Quantidade de voltas da parede
 -> 2 - 2 voltas
